@@ -1,0 +1,249 @@
+/* =========================================================
+   GLOBAL RESET
+========================================================= */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+/* =========================================================
+   THEME VARIABLES
+========================================================= */
+
+/* Light Theme */
+:root[data-theme="light"] {
+  --bg: #f5f7fb;
+  --text: #0f172a;
+  --card: #ffffff;
+  --border: #e5e7eb;
+  --muted: #64748b;
+}
+
+/* Dark Theme */
+:root[data-theme="dark"] {
+  --bg: #0b1220;
+  --text: #e5e7eb;
+  --card: #111827;
+  --border: #1f2937;
+  --muted: #9ca3af;
+}
+
+/* =========================================================
+   APP LAYOUT
+========================================================= */
+.dashboard {
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  padding: 16px;
+}
+
+/* =========================================================
+   GENERIC CARD CLASS (OPTIONAL – USE ONLY IF NEEDED)
+========================================================= */
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+/* =========================================================
+   TYPOGRAPHY
+========================================================= */
+h1, h2, h3, h4 {
+  margin: 0;
+  color: var(--text);
+}
+
+p {
+  margin: 0;
+  color: var(--muted);
+}
+
+/* =========================================================
+   FORM ELEMENTS
+========================================================= */
+button {
+  background: var(--card);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+select {
+  background: var(--card);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-size: 14px;
+}
+
+/* =========================================================
+   SCROLLBAR (OPTIONAL – NICE TOUCH)
+========================================================= */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 8px;
+}
+/* =========================
+   DISTRICT RANKING
+========================= */
+
+.ranking-section {
+  margin-top: 24px;
+}
+
+.section-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.ranking-container {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.ranking-card {
+  min-width: 160px;
+  height: 110px;
+  padding: 16px;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #1f2937, #111827);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #ffffff;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
+}
+
+/* Rank number */
+.rank-number {
+  font-size: 28px;
+  font-weight: 700;
+  color: #38bdf8;
+}
+
+/* Rank suffix */
+.rank-suffix {
+  font-size: 14px;
+  margin-left: 2px;
+  opacity: 0.85;
+}
+
+/* District name */
+.district-name {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* =========================
+   LIGHT MODE
+========================= */
+
+.light .ranking-card {
+  background: linear-gradient(180deg, #f1f5f9, #e2e8f0);
+  color: #0f172a;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+}
+
+.light .rank-number {
+  color: #2563eb;
+}
+.date-button {
+  background: transparent;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #111827;
+  cursor: pointer;
+}
+
+.date-button:hover {
+  background-color: #f3f4f6;
+}
+
+.dark .date-button {
+  color: #e5e7eb;
+  border-color: #374151;
+}
+
+.dark .date-button:hover {
+  background-color: #1f2937;
+}
+.pie-layout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.pie-chart {
+  flex: 0 0 auto;
+}
+
+.pie-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #111827;
+}
+
+.legend-color {
+  width: 14px;
+  height: 14px;
+  border-radius: 4px;
+}
+
+.dark .legend-text {
+  color: #e5e7eb;
+}
+
+
+
+
+
+
+
+/* =========================================================
+   IMPORTANT NOTES
+========================================================= */
+/*
+✔ No global div selectors
+✔ No inline-style overrides
+✔ Charts remain untouched
+✔ District ranking cards stay dark
+✔ Layout remains stable
+*/
